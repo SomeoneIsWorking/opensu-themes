@@ -1,0 +1,92 @@
+{
+  "format": 1,
+  "name": "Papercut",
+  "author": "openSU",
+  "note": "Cut paper hills under a low sun, or the moon",
+  "licence": "MIT; font SIL OFL 1.1",
+  "version": "1.0.0",
+  "palette": {
+    "groundDots": false
+  },
+  "light": {
+    "palette": {
+      "ground": "#FBE3C4",
+      "surface": "#FFF8EC",
+      "control": "#FFFFFF",
+      "controlFocused": "#FFFFFF",
+      "selected": "#F3B78B",
+      "ink": "#33203F",
+      "inkMuted": "#5B4163",
+      "inkFaint": "#5B4163",
+      "accent": "#C2403F",
+      "accentEnd": "#C2403F",
+      "onAccent": "#FFFFFF",
+      "track": "#E3C8A8",
+      "focusRing": "#C2403F",
+      "focusFill": "#B23636",
+      "focusFillEnd": "#B23636",
+      "onFocus": "#FFFFFF",
+      "accentInk": "#A83232",
+      "divider": "#33203F18",
+      "cardShadow": "#33203F38",
+      "scrim": "#33203F88",
+      "toast": "#33203FF4",
+      "onToast": "#FFF1DD",
+      "groundTop": "#FBE3C4",
+      "groundBottom": "#F8CFA6",
+      "chromeInk": "#33203F"
+    }
+  },
+  "dark": {
+    "palette": {
+      "ground": "#1F1C3D",
+      "surface": "#2B2852",
+      "control": "#383468",
+      "controlFocused": "#464080",
+      "selected": "#5F4C94",
+      "ink": "#FFF1DD",
+      "inkMuted": "#D6C8DA",
+      "inkFaint": "#D6C8DA",
+      "accent": "#FF9A76",
+      "accentEnd": "#FF9A76",
+      "onAccent": "#2A1430",
+      "track": "#4B4580",
+      "focusRing": "#FFB98A",
+      "focusFill": "#FFB98A",
+      "focusFillEnd": "#FFB98A",
+      "onFocus": "#2A1430",
+      "accentInk": "#FFB08E",
+      "divider": "#FFF1DD1A",
+      "cardShadow": "#00000060",
+      "scrim": "#0C0A1EB0",
+      "toast": "#383468F4",
+      "onToast": "#FFF1DD",
+      "groundTop": "#1A1836",
+      "groundBottom": "#3B3163",
+      "chromeInk": "#FFF1DD"
+    }
+  },
+  "type": {
+    "face": "Mali-Bold.ttf",
+    "body": 14.5
+  },
+  "shape": {
+    "radius": 18,
+    "smallRadius": 14,
+    "outline": 1.6,
+    "focusRing": 3.5,
+    "focusGap": 2
+  },
+  "home": {
+    "style": "showcase"
+  },
+  "showcase": {
+    "art": false,
+    "covers": "upright",
+    "ring": "accent"
+  },
+  "gameColours": false,
+  "sounds": {
+    "set": "marimba"
+  }
+}

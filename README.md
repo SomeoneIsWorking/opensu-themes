@@ -6,12 +6,14 @@ all.
 
 In openSU they are under Settings › Appearance › Get more themes.
 
-| Theme | Look |
+| | |
 | --- | --- |
-| [Broadsheet](themes/broadsheet) | A newspaper: ink on paper, column rules and an old book face |
-| [Papercut](themes/papercut) | Layers of cut paper, by day and by night: a low sun or the moon, hills and hand lettering |
-| [Phosphor](themes/phosphor) | A green screen terminal: scanlines, square corners and plain type |
-| [Skyline](themes/skyline) | A city at dusk in front of the game's art, its windows lit |
+| [![Broadsheet](docs/themes/images/broadsheet-home.jpg)](docs/themes/broadsheet.md) | **[Broadsheet](docs/themes/broadsheet.md)**<br>A newspaper: ink on warm paper, thin column rules, and one red for whatever has the focus. Covers stand upright with their names under them, square corners everywhere. |
+| [![Papercut](docs/themes/images/papercut-light-home.jpg)](docs/themes/papercut.md)<br>[![Papercut at night](docs/themes/images/papercut-dark-home.jpg)](docs/themes/papercut.md) | **[Papercut](docs/themes/papercut.md)**<br>Layers of cut paper. By day a low sun over orange hills, by night the moon over blue ones; Dark mode in openSU switches between them. The letters look drawn by hand. |
+| [![Phosphor](docs/themes/images/phosphor-home.jpg)](docs/themes/phosphor.md) | **[Phosphor](docs/themes/phosphor.md)**<br>A green screen terminal: one colour on near black, faint scanlines, square corners and letters of one width. Home is a grid of tiles in pages. |
+| [![Skyline](docs/themes/images/skyline-home.jpg)](docs/themes/skyline.md) | **[Skyline](docs/themes/skyline.md)**<br>A city at dusk under the wide picture of the game in focus, its windows lit. Pink runs into orange on whatever is selected. |
+
+Each theme has a page with more pictures.
 
 ## Make one
 
@@ -29,6 +31,8 @@ on screen. It takes a text editor and openSU, nothing to build.
    [uv](https://docs.astral.sh/uv/) and openSU (`--opensu PATH` when it is not on your PATH).
 5. Open a pull request with one theme in it. Leave `index.json` as it is: it is written and signed
    when the theme is accepted.
+
+The theme's page with its pictures (`docs/themes/<id>.md`) is made when it is accepted.
 
 To change a theme that is here already, raise its `version`: openSU offers the new files as an
 update.
@@ -49,6 +53,14 @@ openSU checkout and commit both files together:
 
 ```sh
 uv run --frozen python -m tools.signed_feed sign ../opensu-themes/index.json
+```
+
+The pictures on the themes' pages come from openSU's checkout too, on the library of whoever runs it; look
+at each one before publishing it:
+
+```sh
+uv run --frozen --group art python -m tools.screenshots.theme_pages ../opensu-themes/themes/<id> \
+    --out ../opensu-themes/docs/themes/images --game steam:<app id> --opensu <openSU> --assets <its share/opensu>
 ```
 
 The commits the index names have to stay: after a history rewrite, write and sign it again.

@@ -4,7 +4,7 @@
   "author": "openSU",
   "note": "A newspaper, ink on paper",
   "licence": "MIT; font SIL OFL 1.1",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "palette": {
     "ground": "#F3ECDD",
     "surface": "#FBF7EC",
@@ -33,7 +33,7 @@
     "groundDots": false,
     "chromeInk": "#1B1712"
   },
-  "type": { "face": "OldStandard-Bold.ttf", "title": 25, "heading": 13, "body": 16.5, "caption": 13, "value": 15, "hint": 14, "toast": 15 },
+  "type": { "face": "LibreFranklin-SemiBold.ttf" },
   "shape": { "radius": 0, "smallRadius": 0, "outline": 1.2, "focusRing": 3, "focusGap": 3 },
   "tiles": { "style": "label", "body": "#FBF7EC", "edge": "#1B1712", "well": "#EAE1CD", "focus": "#1B1712" },
   "home": { "style": "showcase" },

@@ -1,0 +1,133 @@
+{
+  "revision": 1,
+  "themes": [
+    {
+      "id": "broadsheet",
+      "name": "Broadsheet",
+      "author": "openSU",
+      "licence": "MIT; font SIL OFL 1.1",
+      "note": "A newspaper, ink on paper",
+      "version": "1.0.0",
+      "commit": "8489f8c35bc99214ba756d3d9d549634a16237d5",
+      "preview": "preview.jpg",
+      "files": [
+        {
+          "path": "OldStandard-Bold.ttf",
+          "size": 267128,
+          "sha256": "7d831e9d799ad23ee98e889381a9db2a283b2dac7f228dd5c06071decb9c54db"
+        },
+        {
+          "path": "OldStandard-OFL.txt",
+          "size": 4373,
+          "sha256": "4faa2d9e2ce0a4b5b37e62ee6fafe474a539b31578f7214ed97cc3503aeb8ebd"
+        },
+        {
+          "path": "theme.json",
+          "size": 1410,
+          "sha256": "c6829465b3147c43023e047afdd42bc6a916c1151c633761cec73771d8f516c4"
+        },
+        {
+          "path": "theme.lua",
+          "size": 1055,
+          "sha256": "f07b08b97c3ca104cfa98f30de69531085384c2388062c1675f671a6cdbccf58"
+        }
+      ]
+    },
+    {
+      "id": "papercut",
+      "name": "Papercut",
+      "author": "openSU",
+      "licence": "MIT; font SIL OFL 1.1",
+      "note": "Cut paper hills under a low sun, or the moon",
+      "version": "1.0.0",
+      "commit": "8489f8c35bc99214ba756d3d9d549634a16237d5",
+      "preview": "preview.jpg",
+      "files": [
+        {
+          "path": "Mali-Bold.ttf",
+          "size": 112176,
+          "sha256": "3e2f421036c3f91eb5ef34650a5cd2116c737a542147769437a9856a455d4462"
+        },
+        {
+          "path": "Mali-OFL.txt",
+          "size": 4381,
+          "sha256": "bc1175730d609233043cde47e48f69831f012e85537c5ec1a2cf4836757c1540"
+        },
+        {
+          "path": "theme.json",
+          "size": 2139,
+          "sha256": "7ab60a7286f2df1bb3ee6cf7c994b0491daf0aed9172dfd5fa4f95d30c0531a4"
+        },
+        {
+          "path": "theme.lua",
+          "size": 1835,
+          "sha256": "8b6e2d9f2ca64e651c166cadc0877bc5ac50036aa782bc544ca3c4859dda9c65"
+        }
+      ]
+    },
+    {
+      "id": "phosphor",
+      "name": "Phosphor",
+      "author": "openSU",
+      "licence": "MIT; font SIL OFL 1.1",
+      "note": "An old green screen terminal",
+      "version": "1.0.0",
+      "commit": "8489f8c35bc99214ba756d3d9d549634a16237d5",
+      "preview": "preview.jpg",
+      "files": [
+        {
+          "path": "IBMPlexMono-OFL.txt",
+          "size": 4456,
+          "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+        },
+        {
+          "path": "IBMPlexMono-SemiBold.ttf",
+          "size": 140216,
+          "sha256": "d3c38e55c78f5b0f28009fddba4834ec503278936a5986032424c9bd2d23aa46"
+        },
+        {
+          "path": "theme.json",
+          "size": 1357,
+          "sha256": "5c174f00a9df515b56df790ece5dacb95b948ad907319e11764063fe88bd6c16"
+        },
+        {
+          "path": "theme.lua",
+          "size": 418,
+          "sha256": "d2323b12c466d305b7fc501ce9efe1f44439bef688fddd94878f39ad77dac060"
+        }
+      ]
+    },
+    {
+      "id": "skyline",
+      "name": "Skyline",
+      "author": "openSU",
+      "licence": "MIT; font SIL OFL 1.1",
+      "note": "A city at dusk, its windows lit",
+      "version": "1.0.0",
+      "commit": "8489f8c35bc99214ba756d3d9d549634a16237d5",
+      "preview": "preview.jpg",
+      "files": [
+        {
+          "path": "ChakraPetch-OFL.txt",
+          "size": 4396,
+          "sha256": "13831d02389d917d22fcfa6c79f98f8acbf61d230add0e73a4d4dc5f3bfb9e56"
+        },
+        {
+          "path": "ChakraPetch-SemiBold.ttf",
+          "size": 78604,
+          "sha256": "45264de3204ddbd5fb3e14a2402acd5c630d16650ae5fc221d2c52da46a6734b"
+        },
+        {
+          "path": "theme.json",
+          "size": 1309,
+          "sha256": "1fdfaf7fd589f756a2439edc15548967ed96b4e2b0dfd74d87459787895e6714"
+        },
+        {
+          "path": "theme.lua",
+          "size": 1852,
+          "sha256": "e17ab4d1a94178a932b4a8c1654780340c2a5555cab1fbd61bd0a4b7742364fd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "themes": [
     {
       "id": "broadsheet",
@@ -7,24 +7,24 @@
       "author": "openSU",
       "licence": "MIT; font SIL OFL 1.1",
       "note": "A newspaper, ink on paper",
-      "version": "1.0.0",
-      "commit": "8489f8c35bc99214ba756d3d9d549634a16237d5",
+      "version": "1.0.1",
+      "commit": "754395257f366750203ef55d8ca3ca81a573dcb9",
       "preview": "preview.jpg",
       "files": [
         {
-          "path": "OldStandard-Bold.ttf",
-          "size": 267128,
-          "sha256": "7d831e9d799ad23ee98e889381a9db2a283b2dac7f228dd5c06071decb9c54db"
+          "path": "LibreFranklin-OFL.txt",
+          "size": 4495,
+          "sha256": "2710268527181a27b8e938617551bae29e714e6525247be6679bf897a9942a60"
         },
         {
-          "path": "OldStandard-OFL.txt",
-          "size": 4373,
-          "sha256": "4faa2d9e2ce0a4b5b37e62ee6fafe474a539b31578f7214ed97cc3503aeb8ebd"
+          "path": "LibreFranklin-SemiBold.ttf",
+          "size": 113208,
+          "sha256": "5306e7a39c1d4fce0e3bd594c8988246c574f5249abc797ef87343dccf559059"
         },
         {
           "path": "theme.json",
-          "size": 1410,
-          "sha256": "c6829465b3147c43023e047afdd42bc6a916c1151c633761cec73771d8f516c4"
+          "size": 1321,
+          "sha256": "f85d674fdd80717b8903742edaf67afe88b7d915e45d1473b268e06efd7cf959"
         },
         {
           "path": "theme.lua",
